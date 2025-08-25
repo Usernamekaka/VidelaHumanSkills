@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Videla Human Skills</title>
+
+  <!-- Favicon principal en la raíz -->
+  <link rel="icon" href="favicon_hd.ico?v=5" type="image/x-icon">
+
+  <!-- PNGs opcionales para compatibilidad -->
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon_16x16.png?v=5">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon_32x32.png?v=5">
+  <link rel="icon" type="image/png" sizes="48x48" href="img/favicon_48x48.png?v=5">
+  <link rel="icon" type="image/png" sizes="64x64" href="img/favicon_64x64.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/favicon_180x180.png?v=5">
+
+  <!-- Performance: preconexión a fonts (si usas Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Bootstrap CSS (primero, para poder sobrescribir con tus estilos) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+    crossorigin="anonymous"
+  />
+
+  <!-- Estilos del proyecto -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/projects.css">
+
+  <!-- Prefetch: página y estilos de Cotizar para navegación instantánea -->
+  <link rel="prefetch" href="cotizar.html" as="document">
+  <!-- Si separaste estilos de cotizar en css/cotizar.css, descomenta la línea siguiente -->
+  <!-- <link rel="prefetch" href="css/cotizar.css" as="style"> -->
+</head>
+
+
+  <body>
+
+    <!-- Navbar (ligera para permitir fondo claro desde tu CSS) -->
+    <nav class="navbar navbar-expand-lg navbar-light shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="img/logo-videla.png" alt="Videla Human Skills" style="height:70px; width:auto;" class="me-2">
+          <span class="fw-bold fs-3">VIDELA</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Proyectos</a></li>
+
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+        <a class="btn btn-cta" href="cotizar.html">Cotizar</a>
+
+
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contenido -->
+    <section id="bienvenida" class="py-5 text-center text-light" style="background-color:#000814;">
+  <div class="container">
+    <img src="img/imagen-principal.jpg" alt="Videla Human Skills" class="img-fluid mb-4" style="max-width:250px;">
+    <h1 class="fw-bold">Bienvenido a <span style="color:#00d4ff;">Videla Human Skills</span></h1>
+    <p class="lead mt-3">
+      Potenciamos las habilidades humanas con el poder de la tecnología, 
+      creando soluciones inteligentes al servicio de las personas.
+    </p>
+  </div>
+</section>
+
+<!-- ACERCA DE NOSOTROS -->
+<section id="acerca" class="section-about py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      
+      <!-- Imágenes cruzadas -->
+      <div class="col-lg-6">
+        <div class="about-photos">
+          <img src="img/kali-linux.jpg" alt="Ciberseguridad" class="photo photo-1">
+          <img src="img/vscode.jpg" alt="Desarrollo de software" class="photo photo-2">
+        </div>
+      </div>
+
+      <!-- Texto -->
+      <div class="col-lg-6">
+        <span class="badge-about">Acerca de nosotros</span>
+        <h2 class="fw-bold mt-3 text-light">
+          Impulsamos las habilidades humanas con el poder de la tecnología
+        </h2>
+        <p class="lead mt-3 text-about">
+          Somos una empresa dedicada a brindar <strong>soluciones informáticas</strong> que combinan 
+          innovación, seguridad y experiencia humana. Nuestro objetivo es crear 
+          herramientas digitales que fortalezcan el trabajo de las personas y potencien 
+          el crecimiento de las organizaciones.
+        </p>
+
+        <h4 class="text-light mt-4">Nuestros servicios:</h4>
+        <ul class="about-list">
+          <li>🌐 Desarrollo de páginas web</li>
+          <li>⚙️ Desarrollo de aplicaciones web</li>
+          <li>💻 Desarrollo de software personalizado</li>
+          <li>🔍 Auditorías informáticas</li>
+          <li>🛡️ Pentesting y hacking ético</li>
+          <li>🖥️ Soporte TI</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos" class="section-projects py-5">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-3">
+      <div>
+        <span class="badge-projects">Proyectos</span>
+        <h2 class="fw-bold text-light mt-2 mb-0">Nuestros proyectos</h2>
+        <p class="text-projects-sub mb-0">Explora algunos de nuestros desarrollos recientes.</p>
+      </div>
+      <a href="services.html" class="btn-projects">Ver servicios</a>
+    </div>
+
+    <div id="carouselProyectos" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3500" data-bs-pause="hover">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselProyectos" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselProyectos" data-bs-slide-to="1"></button>
+      </div>
+
+      <div class="carousel-inner rounded-4 overflow-hidden shadow-lg">
+
+        <!-- Proyecto 1: Alerces -->
+        <div class="carousel-item active">
+          <a href="services.html#alerces" class="d-block">
+            <img src="img/alerces1.jpg" class="d-block w-100 carousel-img" alt="Proyecto Alerces">
+            <div class="carousel-caption d-none d-md-block">
+              
+              <h5>Proyecto Alerces</h5>
+            </div>
+          </a>
+        </div>
+
+        <!-- Proyecto 2: Pavimentos -->
+        <div class="carousel-item">
+          <a href="services.html#pavimentos" class="d-block">
+            <img src="img/pavimentos1.jpg" class="d-block w-100 carousel-img" alt="Proyecto Pavimentos">
+            <div class="carousel-caption d-none d-md-block">
+              
+              <h5>Proyecto Pavimentos</h5>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Controles -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselProyectos" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselProyectos" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO / FOOTER -->
+<section id="contacto" class="section-contact py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- IZQUIERDA: contacto -->
+      <div class="col-lg-6 text-lg-start text-center">
+        <h2 class="fw-bold text-light mb-3">Hablemos de tu proyecto</h2>
+        <p class="text-contact">
+          Escríbenos por WhatsApp, llámanos o envíanos un correo. Respondemos rápido.
+        </p>
+
+        <ul class="contact-list">
+          <li>
+            📞 <a href="tel:+56975261780">+56 9 7526 1780</a>
+          </li>
+          <li>
+            📧 <a href="mailto:videlahumanskills@gmail.com">videlahumanskills@gmail.com</a>
+          </li>
+        </ul>
+
+        <div class="mt-3 d-flex gap-3 flex-wrap">
+          <a class="btn-wsp" href="https://wa.me/56975261780?text=Hola%20Videla%20Human%20Skills%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20proyecto" target="_blank" rel="noopener">
+            WhatsApp
+          </a>
+          <a class="btn-outline" href="mailto:videlahumanskills@gmail.com">Enviar correo</a>
+        </div>
+      </div>
+
+      <!-- DERECHA: Cotizar -->
+      <div class="col-lg-6 d-flex justify-content-lg-end justify-content-center mt-4 mt-lg-0">
+        <a href="cotizar.html" class="btn-cotizar">Cotizar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Burbuja flotante de WhatsApp -->
+<a class="wsp-float" href="https://wa.me/56975261780?text=Hola%20Videla%20Human%20Skills%2C%20me%20gustar%C3%ADa%20cotizar" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+    <path fill="#fff" d="M19.11 17.27c-.29-.16-1.68-.93-1.94-1.03-.26-.1-.45-.16-.64.16-.19.32-.74 1.03-.91 1.24-.16.22-.34.24-.63.08-.29-.16-1.22-.45-2.33-1.45-.86-.76-1.44-1.7-1.61-1.98-.17-.29-.02-.45.14-.6.14-.14.29-.34.43-.51.14-.17.19-.29.29-.48.1-.19.05-.36-.03-.51-.08-.16-.64-1.55-.88-2.12-.23-.56-.47-.49-.64-.5-.16-.01-.35-.01-.54-.01-.19 0-.5.07-.76.36-.26.29-1 1-1 2.39 0 1.39 1.02 2.74 1.16 2.93.14.19 2.01 3.06 4.87 4.29.68.29 1.21.46 1.62.59.68.22 1.3.19 1.79.12.55-.08 1.68-.69 1.92-1.36.24-.67.24-1.25.17-1.36-.07-.11-.26-.18-.55-.34z"/>
+    <path fill="#25D366" d="M15.99 3.2c-6.98 0-12.65 5.67-12.65 12.65 0 2.23.59 4.46 1.72 6.4L3.2 28.8l6.74-1.77a12.6 12.6 0 005.99 1.54h.01c6.98 0 12.65-5.67 12.65-12.65 0-3.38-1.32-6.57-3.72-8.96a12.6 12.6 0 00-8.63-3.76zm0 23c-1.97 0-3.9-.53-5.58-1.54l-.4-.24-4 .99 1.05-3.9-.25-.4a10.64 10.64 0 01-1.6-5.66c0-5.87 4.77-10.64 10.64-10.64 2.85 0 5.53 1.11 7.54 3.12 2.01 2.01 3.12 4.69 3.12 7.54 0 5.87-4.77 10.64-10.64 10.64z"/>
+  </svg>
+</a>
+
+    <!-- Bootstrap JS bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Tu script principal -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

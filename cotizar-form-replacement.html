@@ -1,0 +1,47 @@
+<!-- Reemplazo del <form> en cotizar.html -->
+<form id="contact-form" class="contact-form">
+  <div class="mb-3">
+    <label class="form-label">Nombre</label>
+    <input class="form-control" type="text" name="nombre" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Correo electrónico</label>
+    <input class="form-control" type="email" name="email" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Teléfono</label>
+    <input class="form-control" type="text" name="telefono">
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Mensaje</label>
+    <textarea class="form-control" name="mensaje" rows="5" required></textarea>
+  </div>
+  <button class="btn btn-primary" type="submit">Enviar</button>
+  <p id="form-msg" class="mt-2" style="display:none"></p>
+</form>
+
+<script>
+  const f = document.getElementById('contact-form');
+  const msg = document.getElementById('form-msg');
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.style.display='block'; msg.textContent='Enviando...';
+    const body = Object.fromEntries(new FormData(f).entries());
+    try {
+      const r = await fetch('/api/contact', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body: JSON.stringify(body)
+      });
+      const data = await r.json().catch(() => ({ ok:false }));
+      if (data.ok) {
+        msg.textContent='✅ Mensaje enviado. Gracias por escribirnos.';
+        f.reset();
+      } else {
+        msg.textContent='❌ No se pudo enviar. Intenta más tarde.';
+      }
+    } catch(e) {
+      msg.textContent='❌ Error de conexión. Intenta nuevamente.';
+    }
+  });
+</script>

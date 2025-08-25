@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Proyectos | Videla Human Skills</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Tu CSS -->
+  <link rel="stylesheet" href="css/style.css"/>
+
+  <style>
+    body{ background:#000814; }
+
+    /* HERO */
+    .page-hero{
+      padding: 64px 0 16px;
+      border-bottom: 1px solid rgba(0,212,255,.18);
+      background:#000814;
+    }
+    .page-hero h1{ color:#fff; }
+    .page-hero p{ color:#cfe7ff; }
+
+    /* SECCION PROYECTOS */
+    .section-proj{ padding:40px 0; }
+    .proj-title{
+      color:#fff; display:flex; align-items:center; gap:.6rem;
+      margin-bottom:18px;
+    }
+    .proj-badge{
+      display:inline-block; padding:.2rem .6rem; border-radius:999px;
+      border:1px solid #00d4ff; color:#00d4ff; font-size:.8rem;
+      background:rgba(0,212,255,.08);
+    }
+    .text-subtle{ color:#cfe7ff; }
+
+    /* Cards */
+    .card-proj{
+      background:#0a1320; border:1px solid rgba(0,212,255,.15);
+      border-radius:16px; overflow:hidden; height:100%;
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .card-proj:hover{
+      transform: translateY(-6px);
+      box-shadow:0 14px 38px rgba(0,212,255,.12);
+      border-color: rgba(0,212,255,.35);
+    }
+    .card-proj img{
+      width:100%; height:180px; object-fit:cover; display:block;
+    }
+    .card-proj .card-body{ padding:12px 14px; }
+    .card-proj .card-title{
+      color:#eaf6ff; font-weight:700; font-size:1rem; margin:0;
+    }
+    .card-proj .chip{
+      display:inline-block; margin-top:6px; padding:.15rem .5rem; font-size:.75rem;
+      border-radius:999px; color:#00121a; background:#00d4ff; font-weight:700;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR (simplificado, usa el tuyo si ya está) -->
+  <nav class="navbar navbar-expand-lg" style="background:#e6f0fa;">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="img/logo-videla.png" alt="Videla Human Skills" style="height:48px;width:auto" class="me-2">
+        <span class="fw-bold" style="color:#00d4ff;">VIDELA</span>
+      </a>
+      <div>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="page-hero">
+    <div class="container">
+      <h1 class="fw-bold">Nuestros proyectos</h1>
+      <p>Una selección de 5 desarrollos recientes en web, apps y software.</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PROYECTO ALERCES -->
+    <section class="section-proj">
+      <div class="container">
+        <h2 class="proj-title">Proyecto Alerces <span class="proj-badge">Web</span></h2>
+        <p class="text-subtle">Sitio para Pyme de agua purificada</p>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <a href="services.html#alerces" class="text-decoration-none">
+              <article class="card-proj">
+                <img src="img/alerces1.jpg" alt="Alerces 1">
+                <div class="card-body"><h3 class="card-title">Pantalla inicio</h3></div>
+              </article>
+            </a>
+          </div>
+          <div class="col-md-4">
+            <a href="services.html#alerces" class="text-decoration-none">
+              <article class="card-proj">
+                <img src="img/alerces2.jpg" alt="Alerces 2">
+                <div class="card-body"><h3 class="card-title">Productos</h3></div>
+              </article>
+            </a>
+          </div>
+          <div class="col-md-4">
+            <a href="services.html#alerces" class="text-decoration-none">
+              <article class="card-proj">
+                <img src="img/alerces3.jpg" alt="Alerces 3">
+                <div class="card-body"><h3 class="card-title">Landing</h3></div>
+              </article>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTO FASALCON -->
+    <section class="section-proj">
+      <div class="container">
+        <h2 class="proj-title">Proyecto Fasalcon <span class="proj-badge">Web</span></h2>
+        
+        <div class="row g-4">
+          <div class="col-md-6">
+            <a href="services.html#fasalcon">
+              <article class="card-proj">
+                <img src="img/fasalcon1.jpg" alt="Fasalcon 1">
+              </article>
+            </a>
+          </div>
+          <div class="col-md-6">
+            <a href="services.html#fasalcon">
+              <article class="card-proj">
+                <img src="img/fasalcon2.jpg" alt="Fasalcon 2">
+              </article>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTO PAVIMENTOS -->
+    <section class="section-proj">
+      <div class="container">
+        <h2 class="proj-title">Proyecto Pavimentos <span class="proj-badge">Web</span></h2>
+        
+        <div class="row g-4">
+          <div class="col-md-4"><a href="services.html#pavimentos"><article class="card-proj"><img src="img/pavimentos1.jpg"></article></a></div>
+          <div class="col-md-4"><a href="services.html#pavimentos"><article class="card-proj"><img src="img/pavimentos2.jpg"></article></a></div>
+          <div class="col-md-4"><a href="services.html#pavimentos"><article class="card-proj"><img src="img/pavimentos3.jpg"></article></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTO PROBNB -->
+    <section class="section-proj">
+      <div class="container">
+        <h2 class="proj-title">Proyecto Probnb <span class="proj-badge">Web</span></h2>
+    
+        <div class="row g-4">
+          <div class="col-md-4"><a href="services.html#probnb"><article class="card-proj"><img src="img/probnb1.jpg"></article></a></div>
+          <div class="col-md-4"><a href="services.html#probnb"><article class="card-proj"><img src="img/probnb2.jpg"></article></a></div>
+          <div class="col-md-4"><a href="services.html#probnb"><article class="card-proj"><img src="img/probnb3.jpg"></article></a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTO REFUGIO -->
+    <section class="section-proj">
+      <div class="container">
+        <h2 class="proj-title">Proyecto Refugio <span class="proj-badge">Web</span></h2>
+        <p class="text-subtle">Página de arriendos de cabañas</p>
+        <div class="row g-4">
+          <div class="col-md-4"><a href="services.html#refugio"><article class="card-proj"><img src="img/refugio1.jpg"></article></a></div>
+          <div class="col-md-4"><a href="services.html#refugio"><article class="card-proj"><img src="img/refugio2.jpg"></article></a></div>
+          <div class="col-md-4"><a href="services.html#refugio"><article class="card-proj"><img src="img/refugio3.jpg"></article></a></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER reutiliza el que ya hicimos -->
+  <section id="contacto" class="section-contact py-5">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <h2 class="fw-bold text-light mb-2">Hablemos de tu proyecto</h2>
+        <ul class="contact-list">
+          <li>📞 <a href="tel:+56975261780">+56 9 7526 1780</a></li>
+          <li>📧 <a href="mailto:videlahumanskills@gmail.com">videlahumanskills@gmail.com</a></li>
+        </ul>
+      </div>
+      <a href="cotizar.html" class="btn-cotizar">Cotizar</a>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
